@@ -15,6 +15,7 @@
 * Following the preamble, one of two sync words are seen:
   * Mode 1 - 0x55A59AA6
   * Mode 2 - 0x9A99A656
+* In the case of mode 2, the transmission then switches to 142.222kBaud NRZ encoding.
 
 TODO: add screenshots
 
