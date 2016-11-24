@@ -12,9 +12,9 @@
   * Mode 2
     * 142.222kBaud
     * NRZ encoding
-* Each packet starts with a (TODO: ??ms) preamble consisting of alternating low/high symbols at 35.5555kBaud
-* After (TODO: ??ms), a double high is seen, followed by (TODO: ??ms) of high/low.
-* Following the preamble, one of two sync words are seen:
+* Each packet starts with a 19.8ms (704 symbols) preamble consisting of alternating low/high at 35.5555kBaud (Manchester encoded 0's)
+* Next a double high is seen, followed by 1.8ms (64 symbols) of high/low. (Manchester encoded 1's)
+* Following this preamble, one of two sync words are seen:
   * Mode 1 - 0x55A59AA6
   * Mode 2 - 0x9A99A656
 * In the case of mode 2, the transmission then switches to 142.222kBaud NRZ encoding.
