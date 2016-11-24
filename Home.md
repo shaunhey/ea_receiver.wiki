@@ -36,5 +36,7 @@ TODO: add screenshots
 
 ##References
 [1] https://fccid.io/QZC-RX2EA4
+
 [2] https://fccid.io/document.php?id=1244876
+
 [3] https://www.ifixit.com/Teardown/Elster+REX2+Smart+Meter+Teardown/5710/1#s25020
