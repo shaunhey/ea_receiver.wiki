@@ -13,13 +13,13 @@
     * 142.222kBaud
     * NRZ encoding
 * Each packet starts with a 19.8ms (704 symbols) preamble consisting of alternating low/high at 35.5555kBaud (Manchester encoded 0's)
-* Next a double high is seen, followed by 1.8ms (64 symbols) of high/low. (Manchester encoded 1's)
+* Next, 1.8ms (64 symbols) of high/low. (Manchester encoded 1's).
 * Following this preamble, one of two sync words are seen:
   * Mode 1 - 0x55A59AA6
   * Mode 2 - 0x9A99A656
-* In the case of mode 2, the transmission then switches to 142.222kBaud NRZ encoding.
+* In the case of mode 2, the transmission switches to 142.222kBaud NRZ encoding.
 * Each packet starts with a length prefix (Mode 1: 1 byte, Mode 2: 2 bytes)
-* Each packet ends with a 2 byte checksum suffix (CRC16 ccitt w/ 0x8408 polynomial)
+* Each packet ends with a 2 byte checksum suffix (CCITT CRC16 w/ 0x8408 polynomial)
   * Note: Length does not include prefix or suffix
 
 TODO: add screenshots
